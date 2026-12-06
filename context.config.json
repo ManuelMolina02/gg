@@ -1,0 +1,49 @@
+{
+  "symbolIndex": {
+    "scanDirs": [
+      "app",
+      "src",
+      "components",
+      "hooks",
+      "lib"
+    ]
+  },
+  "importMap": {
+    "scanDirs": [
+      "app",
+      "src",
+      "components",
+      "hooks",
+      "lib"
+    ]
+  },
+  "dependencyTree": {
+    "pages": [],
+    "output": "architecture/dependency-tree.md",
+    "maxDepth": 14,
+    "includeExternalImports": false
+  },
+  "supabaseQueryMap": {
+    "flow": "default",
+    "sourceFiles": [],
+    "flowKeywords": [],
+    "tableKeywords": []
+  },
+  "sourceSnapshot": {
+    "sourceDir": "app/api",
+    "output": "reports/api-source-snapshot.md",
+    "recursive": true,
+    "extensions": [
+      ".ts",
+      ".tsx",
+      ".js",
+      ".jsx",
+      ".mjs",
+      ".cjs"
+    ]
+  },
+  "deadCode": {
+    "ignorePatterns": [],
+    "safeList": []
+  }
+}
